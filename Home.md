@@ -1,6 +1,8 @@
-# 機能強化版 ox_inventory
+# 機能強化版 Ox Inventory
 
-これはox_inventoryのフォークプロジェクトです。**必ず、ox_inventoryの[公式ドキュメント](https://overextended.dev/ox_inventory)も合わせてご確認ください。**
+これはOx Inventoryのフォークプロジェクトです。**必ず、Ox Inventoryの[公式ドキュメント](https://overextended.dev/ox_inventory)または、[Community Oxドキュメント](https://coxdocs.dev/ox_inventory)も合わせてご確認ください。**
+> [!NOTE]
+> **v2.44.6-fork1**以降のバージョンでは、Community Oxフォークの更新内容を統合しています。
 
 ## 特徴
 
@@ -67,7 +69,7 @@ start ox_inventory
 ```sh
 # Shared
 # インベントリのヘッダーに表示する資金のタイプを設定
-set inventory:money ["cash", "bank"]
+setr inventory:money ["cash", "bank"]
 
 
 # Client
