@@ -24,6 +24,7 @@ ox_inventoryの現行バージョンではQBCoreのサポートが廃止され�
 ### サーバーロゴの表示
 設定により、インベントリ中央にサーバーロゴ等の画像を表示することができます。
 
+## [導入手順](https://github.com/puchunx/ox_inventory/wiki/Installation)
 
 ## 免責事項
 
