@@ -2,7 +2,7 @@
 
 これはOx Inventoryのフォークプロジェクトです。**必ず、Ox Inventoryの[公式ドキュメント](https://overextended.dev/ox_inventory)または、[Community Oxドキュメント](https://coxdocs.dev/ox_inventory)も合わせてご確認ください。**
 > [!NOTE]
-> **v2.44.6-fork1**以降のバージョンでは、Community Oxフォークの更新内容を統合しています。
+> **v2.44.6-fork1**以降のバージョンでは、[Community Oxフォーク](https://github.com/communityox/ox_inventory)の更新内容を統合しています。
 
 ## 特徴
 
